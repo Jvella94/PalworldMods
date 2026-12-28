@@ -1,0 +1,10 @@
+// FasterMountsPS - flying override speeds x2 for walking flyers (dumped from game data 28/12/2026)
+// Frostallion / Frostallion Noct have no override (-1) and use RideSprintSpeed from the raw table instead.
+{
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlackGriffon/BP_BlackGriffon.BP_BlackGriffon_C": { "CharacterMovement": { "OverrideFlySpeed": 2200.0, "OverrideFlySprintSpeed": 3200.0 } }, // Shadowbeak - original fly/fly sprint: 1100/1600
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SkyDragon/BP_SkyDragon.BP_SkyDragon_C": { "CharacterMovement": { "OverrideFlySpeed": 1800.0, "OverrideFlySprintSpeed": 2800.0 } }, // Quivern - original fly/fly sprint: 900/1400
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SkyDragon/BP_SkyDragon_Grass.BP_SkyDragon_Grass_C": { "CharacterMovement": { "OverrideFlySpeed": 1800.0, "OverrideFlySprintSpeed": 2800.0 } }, // Quivern Botan - original fly/fly sprint: 900/1400
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FairyDragon/BP_FairyDragon.BP_FairyDragon_C": { "CharacterMovement": { "OverrideFlySpeed": 1400.0, "OverrideFlySprintSpeed": 2000.0 } }, // Elphidran - original fly/fly sprint: 700/1000
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FairyDragon/BP_FairyDragon_Water.BP_FairyDragon_Water_C": { "CharacterMovement": { "OverrideFlySpeed": 1400.0, "OverrideFlySprintSpeed": 2000.0 } }, // Elphidran Aqua - original fly/fly sprint: 700/1000
+  "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DarkMechaDragon/BP_DarkMechaDragon.BP_DarkMechaDragon_C": { "CharacterMovement": { "OverrideFlySpeed": 3400.0, "OverrideFlySprintSpeed": 5400.0 } } // Xenolord - original fly/fly sprint: 1700/2700
+}

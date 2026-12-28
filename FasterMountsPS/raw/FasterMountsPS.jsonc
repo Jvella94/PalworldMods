@@ -1,0 +1,127 @@
+// FasterMountsPS - RideSprintSpeed x2, plus SwimSpeed/SwimDashSpeed x2 for water mounts (generated from game data 28/12/2026)
+// Format: "InternalId": { new speed }, // In-game name - original speed
+{
+  "DT_PalMonsterParameter": {
+    "GoldenHorse": { "RideSprintSpeed": 2520 }, // Gildane - original: 1260
+    "Boar": { "RideSprintSpeed": 1600 }, // Rushoar - original: 800
+    "Deer": { "RideSprintSpeed": 1800 }, // Eikthyrdeer - original: 900
+    "Deer_Ground": { "RideSprintSpeed": 1800 }, // Eikthyrdeer Terra - original: 900
+    "ElecPanda": { "RideSprintSpeed": 2000 }, // Grizzbolt - original: 1000
+    "Garm": { "RideSprintSpeed": 2100 }, // Direhowl - original: 1050
+    "Kirin": { "RideSprintSpeed": 2200 }, // Univolt - original: 1100
+    "Kirin_Ice": { "RideSprintSpeed": 2200 }, // Univolt Cryst - original: 1100
+    "Umihebi": { "RideSprintSpeed": 2000, "SwimSpeed": 2160, "SwimDashSpeed": 3600 }, // Jormuntide - original sprint/swim/swim dash: 1000/1080/1800
+    "Umihebi_Fire": { "RideSprintSpeed": 2000 }, // Jormuntide Ignis - original: 1000
+    "Suzaku": { "RideSprintSpeed": 2200 }, // Suzaku - original: 1100
+    "Suzaku_Water": { "RideSprintSpeed": 2200 }, // Suzaku Aqua - original: 1100
+    "FireKirin": { "RideSprintSpeed": 2600 }, // Pyrin - original: 1300
+    "FireKirin_Dark": { "RideSprintSpeed": 2600 }, // Pyrin Noct - original: 1300
+    "FairyDragon": { "RideSprintSpeed": 1600 }, // Elphidran - original: 800
+    "FairyDragon_Water": { "RideSprintSpeed": 1600, "SwimSpeed": 2268, "SwimDashSpeed": 2880 }, // Elphidran Aqua - original sprint/swim/swim dash: 800/1134/1440
+    "Alpaca": { "RideSprintSpeed": 1800 }, // Melpaca - original: 900
+    "Serpent": { "RideSprintSpeed": 1600, "SwimSpeed": 1800, "SwimDashSpeed": 2880 }, // Surfent - original sprint/swim/swim dash: 800/900/1440
+    "Serpent_Ground": { "RideSprintSpeed": 1600 }, // Surfent Terra - original: 800
+    "BlueDragon": { "RideSprintSpeed": 1800, "SwimSpeed": 1840, "SwimDashSpeed": 2000 }, // Azurobe - original sprint/swim/swim dash: 900/920/1000
+    "BlueDragon_Ice": { "RideSprintSpeed": 1800, "SwimSpeed": 1840, "SwimDashSpeed": 2000 }, // Azurobe Cryst - original sprint/swim/swim dash: 900/920/1000
+    "FengyunDeeper": { "RideSprintSpeed": 2100 }, // Fenglope - original: 1050
+    "VolcanicMonster": { "RideSprintSpeed": 2000 }, // Reptyro - original: 1000
+    "VolcanicMonster_Ice": { "RideSprintSpeed": 2000 }, // Reptyro Cryst - original: 1000
+    "GhostBeast": { "RideSprintSpeed": 2200 }, // Maraith - original: 1100
+    "LazyDragon": { "RideSprintSpeed": 2000 }, // Relaxaurus - original: 1000
+    "LazyDragon_Electric": { "RideSprintSpeed": 2000 }, // Relaxaurus Lux - original: 1000
+    "AmaterasuWolf": { "RideSprintSpeed": 2200 }, // Kitsun - original: 1100
+    "BirdDragon": { "RideSprintSpeed": 1700 }, // Vanwyrm - original: 850
+    "BirdDragon_Ice": { "RideSprintSpeed": 1700 }, // Vanwyrm Cryst - original: 850
+    "FlowerDinosaur": { "RideSprintSpeed": 2060 }, // Dinossom - original: 1030
+    "FlowerDinosaur_Electric": { "RideSprintSpeed": 2060 }, // Dinossom Lux - original: 1030
+    "IceHorse": { "RideSprintSpeed": 3600 }, // Frostallion - original: 1800
+    "IceHorse_Dark": { "RideSprintSpeed": 3600 }, // Frostallion Noct - original: 1800
+    "GrassMammoth": { "RideSprintSpeed": 2060 }, // Mammorest - original: 1030
+    "GrassMammoth_Ice": { "RideSprintSpeed": 2060 }, // Mammorest Cryst - original: 1030
+    "SakuraSaurus": { "RideSprintSpeed": 2040 }, // Broncherry - original: 1020
+    "SakuraSaurus_Water": { "RideSprintSpeed": 2040 }, // Broncherry Aqua - original: 1020
+    "Horus": { "RideSprintSpeed": 2800 }, // Faleris - original: 1400
+    "KingBahamut": { "RideSprintSpeed": 2400 }, // Blazamut - original: 1200
+    "KingBahamut_Dragon": { "RideSprintSpeed": 2400 }, // Blazamut Ryu - original: 1200
+    "IceDeer": { "RideSprintSpeed": 2140 }, // Reindrix - original: 1070
+    "BlackGriffon": { "RideSprintSpeed": 2400 }, // Shadowbeak - original: 1200
+    "Yeti": { "RideSprintSpeed": 2100 }, // Wumpo - original: 1050
+    "Yeti_Grass": { "RideSprintSpeed": 2100 }, // Wumpo Botan - original: 1050
+    "HawkBird": { "RideSprintSpeed": 1500 }, // Nitewing - original: 750
+    "GrassPanda": { "RideSprintSpeed": 2000 }, // Mossanda - original: 1000
+    "GrassPanda_Electric": { "RideSprintSpeed": 2000 }, // Mossanda Lux - original: 1000
+    "FlameBuffalo": { "RideSprintSpeed": 2100 }, // Arsox - original: 1050
+    "ThunderDog": { "RideSprintSpeed": 2300 }, // Rayhound - original: 1150
+    "ThunderDog_Ice": { "RideSprintSpeed": 2300 }, // Rayhound Cryst - original: 1150
+    "BlackMetalDragon": { "RideSprintSpeed": 2200 }, // Astegon - original: 1100
+    "JetDragon": { "RideSprintSpeed": 6600 }, // Jetragon - original: 3300
+    "Manticore": { "RideSprintSpeed": 2400 }, // Blazehowl - original: 1200
+    "Manticore_Dark": { "RideSprintSpeed": 2400 }, // Blazehowl Noct - original: 1200
+    "KingAlpaca": { "RideSprintSpeed": 2080 }, // Kingpaca - original: 1040
+    "KingAlpaca_Ice": { "RideSprintSpeed": 2080 }, // Kingpaca Cryst - original: 1040
+    "MopKing": { "RideSprintSpeed": 2040 }, // Sweepa - original: 1020
+    "ThunderBird": { "RideSprintSpeed": 2400 }, // Beakon - original: 1200
+    "ThunderBird_Ice": { "RideSprintSpeed": 2400 }, // Beakon Cryst - original: 1200
+    "SaintCentaur": { "RideSprintSpeed": 3600 }, // Paladius - original: 1800
+    "WeaselDragon": { "RideSprintSpeed": 2100, "SwimSpeed": 2700, "SwimDashSpeed": 3780 }, // Chillet - original sprint/swim/swim dash: 1050/1350/1890
+    "WeaselDragon_Fire": { "RideSprintSpeed": 2100 }, // Chillet Ignis - original: 1050
+    "SkyDragon": { "RideSprintSpeed": 1900 }, // Quivern - original: 950
+    "SkyDragon_Grass": { "RideSprintSpeed": 1900 }, // Quivern Botan - original: 950
+    "HadesBird": { "RideSprintSpeed": 2200 }, // Helzephyr - original: 1100
+    "HadesBird_Electric": { "RideSprintSpeed": 2200 }, // Helzephyr Lux - original: 1100
+    "RedArmorBird": { "RideSprintSpeed": 2600 }, // Ragnahawk - original: 1300
+    "BlackCentaur": { "RideSprintSpeed": 3800 }, // Necromus - original: 1900
+    "NaughtyCat": { "RideSprintSpeed": 2000 }, // Grintale - original: 1000
+    "MoonQueen": { "RideSprintSpeed": 3200 }, // Selyne - original: 1600
+    "MushroomDragon": { "RideSprintSpeed": 2100 }, // Shroomer - original: 1050
+    "MushroomDragon_Dark": { "RideSprintSpeed": 2100 }, // Shroomer Noct - original: 1050
+    "GuardianDog": { "RideSprintSpeed": 2160 }, // Yakumo - original: 1080
+    "FeatherOstrich": { "RideSprintSpeed": 2400 }, // Dazemu - original: 1200
+    "WhiteAlienDragon": { "RideSprintSpeed": 2400 }, // Xenogard - original: 1200
+    "VolcanoDragon": { "RideSprintSpeed": 1700 }, // Moldron - original: 850
+    "VolcanoDragon_Ice": { "RideSprintSpeed": 1700 }, // Moldron Cryst - original: 850
+    "DarkMechaDragon": { "RideSprintSpeed": 1320 }, // Xenolord - original: 660
+    "NightBlueHorse": { "RideSprintSpeed": 2500 }, // Starryon - original: 1250
+    "NightBlueHorse_Neutral": { "RideSprintSpeed": 2500 }, // Starryon Primo - original: 1250
+    "WhiteShieldDragon": { "RideSprintSpeed": 2100 }, // Silvegis - original: 1050
+    "WhiteDeer": { "RideSprintSpeed": 2400 }, // Celesdir - original: 1200
+    "WhiteDeer_Dark": { "RideSprintSpeed": 2400 }, // Celesdir Noct - original: 1200
+    "KingWhale": { "RideSprintSpeed": 6000 }, // Panthalus - original: 3000
+    "PurpleSpider": { "RideSprintSpeed": 2000 }, // Tarantriss - original: 1000
+    "BlueThunderHorse": { "RideSprintSpeed": 2520 }, // Azurmane - original: 1260
+    "IceNarwhal": { "RideSprintSpeed": 1500, "SwimSpeed": 1700, "SwimDashSpeed": 1900 }, // Whalaska - original sprint/swim/swim dash: 750/850/950
+    "IceNarwhal_Fire": { "RideSprintSpeed": 1500, "SwimSpeed": 1700, "SwimDashSpeed": 1900 }, // Whalaska Ignis - original sprint/swim/swim dash: 750/850/950
+    "AmaterasuWolf_Dark": { "RideSprintSpeed": 2200 }, // Kitsun Noct - original: 1100
+    "FengyunDeeper_Electric": { "RideSprintSpeed": 2100 }, // Fenglope Lux - original: 1050
+    "Horus_Water": { "RideSprintSpeed": 2800 }, // Faleris Aqua - original: 1400
+    "SnowTigerBeastman": { "RideSprintSpeed": 2200 }, // Bastigor - original: 1100
+    "GhostAnglerFish": { "RideSprintSpeed": 1600, "SwimSpeed": 2400, "SwimDashSpeed": 2700 }, // Ghangler - original sprint/swim/swim dash: 800/1200/1350
+    "GhostAnglerfish_Fire": { "RideSprintSpeed": 1600, "SwimSpeed": 2400, "SwimDashSpeed": 2700 }, // Ghangler Ignis - original sprint/swim/swim dash: 800/1200/1350
+    "LegendDeer": { "RideSprintSpeed": 3800 }, // Hartalis - original: 1900
+    "IceSeal": { "RideSprintSpeed": 750 }, // Polapup - original: 375
+    "IceSeal_Ground": { "RideSprintSpeed": 750 }, // Polapup Terra - original: 375
+    "ThiefBird": { "RideSprintSpeed": 2700 }, // Roujay - original: 1350
+    "Plesiosaur": { "RideSprintSpeed": 2040 }, // Braloha - original: 1020
+    "TropicalOstrich": { "RideSprintSpeed": 2000 }, // Palumba - original: 1000
+    "GrassGolem": { "RideSprintSpeed": 1600 }, // Dualith - original: 800
+    "GrassGolem_Dark": { "RideSprintSpeed": 1600 }, // Dualith Noct - original: 800
+    "CubeTurtle": { "RideSprintSpeed": 1080 }, // Tetroise - original: 540
+    "CubeTurtle_Neutral": { "RideSprintSpeed": 1080 }, // Tetroise Primo - original: 540
+    "ThunderFluffyBird": { "RideSprintSpeed": 2000 }, // Dynamoff - original: 1000
+    "PoseidonOrca": { "RideSprintSpeed": 2240, "SwimSpeed": 3600, "SwimDashSpeed": 4000 }, // Neptilius - original sprint/swim/swim dash: 1120/1800/2000
+    "YakushimaMonster001": { "RideSprintSpeed": 900 }, // Green Slime - original: 450
+    "YakushimaMonster001_Blue": { "RideSprintSpeed": 900 }, // Blue Slime - original: 450
+    "YakushimaMonster001_Red": { "RideSprintSpeed": 900 }, // Red Slime - original: 450
+    "YakushimaMonster001_Purple": { "RideSprintSpeed": 900 }, // Purple Slime - original: 450
+    "YakushimaMonster001_Pink": { "RideSprintSpeed": 900 }, // Illuminant Slime - original: 450
+    "YakushimaMonster001_Rainbow": { "RideSprintSpeed": 900 }, // Rainbow Slime - original: 450
+    "KingSunfish": { "RideSprintSpeed": 1800, "SwimSpeed": 2200, "SwimDashSpeed": 2600 }, // Solmora - original sprint/swim/swim dash: 900/1100/1300
+    "KingSunfish_Thunder": { "RideSprintSpeed": 1800, "SwimSpeed": 2200, "SwimDashSpeed": 2600 }, // Solmora Lux - original sprint/swim/swim dash: 900/1100/1300
+    "SumoDog": { "RideSprintSpeed": 1620 }, // Bulldosu - original: 810
+    "LotusDragon": { "RideSprintSpeed": 3000, "SwimSpeed": 3200, "SwimDashSpeed": 3800 }, // Ophydia - original sprint/swim/swim dash: 1500/1600/1900
+    "BlueSkyDragon": { "RideSprintSpeed": 5600 }, // Shaolong - original: 2800
+    "GhostDragon": { "RideSprintSpeed": 5500 }, // Eidrolon - original: 2750
+    "GhostDragon_Fire": { "RideSprintSpeed": 5500 }, // Eidrolon Ignis - original: 2750
+    "DomeArmorDragon": { "RideSprintSpeed": 2200 } // Aegidron - original: 1100
+  }
+}
