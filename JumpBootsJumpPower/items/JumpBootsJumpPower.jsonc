@@ -1,0 +1,8 @@
+{
+  // Item definitions (DA_StaticItemDataAsset). The game reads equipment passives from here, not from
+  // DT_ItemDataTable. The boots keep their own extra-jump passive in the first slot; the second slot
+  // gets the Anti-Gravity Belt's passive. The game's own Accessory_JumpAir items use both slots too.
+  "Accessory_JumpCount_Increase1": { "PassiveSkill2": "JumpPower_Increase" },
+  "Accessory_JumpCount_Increase2": { "PassiveSkill2": "JumpPower_Increase" },
+  "Accessory_JumpCount_Increase3": { "PassiveSkill2": "JumpPower_Increase" }
+}

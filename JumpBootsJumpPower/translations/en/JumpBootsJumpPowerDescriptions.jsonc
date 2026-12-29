@@ -1,0 +1,8 @@
+{
+  // Descriptions for the jump boots: the game's text plus the Jump Power Boost added by this mod.
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_JumpCount_Increase1": "An accessory that allows the player to jump in mid-air when equipped.\r\nAlso increases the player's jump power (Anti-Gravity Belt effect).",
+    "ITEM_DESC_Accessory_JumpCount_Increase2": "An accessory that allows the player to perform double jumps in mid-air when equipped.\r\nAlso increases the player's jump power (Anti-Gravity Belt effect).",
+    "ITEM_DESC_Accessory_JumpCount_Increase3": "An accessory that allows the player to perform triple jumps in mid-air when equipped.\r\nAlso increases the player's jump power (Anti-Gravity Belt effect)."
+  }
+}
