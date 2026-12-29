@@ -1,0 +1,12 @@
+{
+  // Every condensation rank (1-4 stars) needs only 1 Pal of the same species.
+  "BP_PalGameSetting_C": {
+    "CharacterRankUpRequiredNumDefault": 1,
+    "CharacterRankUpRequiredNumMap": [
+      { "Key": 1, "Value": 1 },
+      { "Key": 2, "Value": 1 },
+      { "Key": 3, "Value": 1 },
+      { "Key": 4, "Value": 1 }
+    ]
+  }
+}
