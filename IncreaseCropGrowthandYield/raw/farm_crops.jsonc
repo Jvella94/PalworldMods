@@ -1,0 +1,13 @@
+{
+  "DT_MapObjectFarmCrop": {
+    "Berries": { "GrowupTime": 720,  "CropItemNum": 40 },
+    "Wheat":   { "GrowupTime": 1080, "CropItemNum": 40 },
+    "Tomato":  { "GrowupTime": 1200, "CropItemNum": 40 },
+    "Lettuce": { "GrowupTime": 1320, "CropItemNum": 40 },
+    "Potato":  { "GrowupTime": 1400, "CropItemNum": 40 },
+    "Corn":    { "GrowupTime": 1440, "CropItemNum": 40 },
+    "Pumpkin": { "GrowupTime": 1440, "CropItemNum": 40 },
+    "Carrot":  { "GrowupTime": 1480, "CropItemNum": 40 },
+    "Onion":   { "GrowupTime": 1560, "CropItemNum": 40 }
+  }
+}
