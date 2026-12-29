@@ -1,0 +1,53 @@
+// Pit and station work per cycle, same values as PitsEnhanceR75.
+{
+    "DT_MapObjectItemProductDataTable": {
+        "Well": {
+            "RequiredWorkAmount": 250
+        },
+        "StonePit": {
+            "RequiredWorkAmount": 200
+        },
+        "StationDeforest2": {
+            "RequiredWorkAmount": 200
+        },
+        "CopperPit": {
+            "RequiredWorkAmount": 2000
+        },
+        "CopperPit_2": {
+            "RequiredWorkAmount": 400
+        },
+        "OilPump": {
+            "RequiredWorkAmount": 2000
+        },
+        "CoalPit": {
+            "RequiredWorkAmount": 2000
+        },
+        "SulfurPit": {
+            "RequiredWorkAmount": 2000
+        },
+        "QuartzPit": {
+            "RequiredWorkAmount": 2500
+        },
+        "CrystalPit": {
+            "RequiredWorkAmount": 5000
+        },
+        "SkyIslandOrePit": {
+            "RequiredWorkAmount": 6250
+        },
+        "StationDeforest3": {
+            "RequiredWorkAmount": 2000
+        },
+        "PalCrstalPit": {
+            "RequiredWorkAmount": 112
+        },
+        "ChromiumPit": {
+            "RequiredWorkAmount": 2000
+        },
+        "OilPump02": {
+            "RequiredWorkAmount": 2000
+        },
+        "ManganesePit": {
+            "RequiredWorkAmount": 5000
+        }
+    }
+}
