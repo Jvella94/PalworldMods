@@ -48,6 +48,9 @@
         },
         "ManganesePit": {
             "RequiredWorkAmount": 5000
+        },
+        "ManganesePit_2": {
+            "RequiredWorkAmount": 5000
         }
     }
 }
