@@ -1,0 +1,6 @@
+{
+  // Coal Mine needs the same work per cycle as the Stone Pit (vanilla coal 8000, stone 800).
+  "DT_MapObjectItemProductDataTable": {
+    "CoalPit": { "RequiredWorkAmount": 800 }
+  }
+}

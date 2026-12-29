@@ -1,0 +1,21 @@
+{
+  // Fishing ponds: every catch needs 1 work, so it finishes instantly (vanilla 9600 / 12000 / 15000).
+  // "RequiredWorkAmound" is the game's own spelling.
+  "BP_BuildObject_FishingPond01_C": {
+    "FishPondParameter": {
+      "LotteryDataMapByLotteryName": [
+        { "Key": { "Key": "Small" }, "Value": { "RequiredMaterialStaticItemId": { "Key": "FishingBait_1" }, "RequiredMaterialItemNum": 10, "RequiredWorkAmound": 1.0 } },
+        { "Key": { "Key": "Medium" }, "Value": { "RequiredMaterialStaticItemId": { "Key": "FishingBait_2" }, "RequiredMaterialItemNum": 10, "RequiredWorkAmound": 1.0 } }
+      ]
+    }
+  },
+  "BP_BuildObject_FishingPond02_C": {
+    "FishPondParameter": {
+      "LotteryDataMapByLotteryName": [
+        { "Key": { "Key": "Small" }, "Value": { "RequiredMaterialStaticItemId": { "Key": "FishingBait_1" }, "RequiredMaterialItemNum": 10, "RequiredWorkAmound": 1.0 } },
+        { "Key": { "Key": "Medium" }, "Value": { "RequiredMaterialStaticItemId": { "Key": "FishingBait_2" }, "RequiredMaterialItemNum": 10, "RequiredWorkAmound": 1.0 } },
+        { "Key": { "Key": "Big" }, "Value": { "RequiredMaterialStaticItemId": { "Key": "FishingBait_3" }, "RequiredMaterialItemNum": 10, "RequiredWorkAmound": 1.0 } }
+      ]
+    }
+  }
+}
